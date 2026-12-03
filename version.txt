@@ -1,4 +1,4 @@
-VERSION=27.1.20261203
+VERSION=27.2.20261203
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=1C2A2140F4EDB5B52095B07F10434F5CB1737EC9236D6DC8C17369B5411376F2
-NOTES=Dua toan bo nut Tro tia Text/Giang va Xoa tia tro/Xoa net Giang len mat chinh Ribbon BOC TACH QS (4 cot x 3 hang) kem Icon ICON_TRACE moi
+SHA256=949C2682DC7682F1C9DDE6ECC8A127D8E8D27E8DDA6B1BBEE585CB6576BB6709
+NOTES=Them nut Cai Font (CAIFONT) tai goi 345+ SHX va cai hang loat SHX/TTF, tich hop 58 BigFont/SHX co ban va bo giai ma BigFont (/S /F /{ /M /J /G) -> Unicode
