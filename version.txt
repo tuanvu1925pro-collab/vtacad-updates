@@ -1,4 +1,4 @@
-VERSION=27.0.20261203
+VERSION=27.1.20261203
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=C5A3255722585FF45D24A7BE3D0F61977F1CB701416BBD0A887A9F34BD67C8F1
-NOTES=Thiet ke lai toan bo giao dien Ribbon 7 nhom gon dep chuan Autodesk Dark UI, khong con bi cut chu va dong bo 70 Icon BMP
+SHA256=1C2A2140F4EDB5B52095B07F10434F5CB1737EC9236D6DC8C17369B5411376F2
+NOTES=Dua toan bo nut Tro tia Text/Giang va Xoa tia tro/Xoa net Giang len mat chinh Ribbon BOC TACH QS (4 cot x 3 hang) kem Icon ICON_TRACE moi
