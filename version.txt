@@ -1,4 +1,4 @@
-VERSION=26.9.20261203
+VERSION=27.0.20261203
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=A5789FA36D1A8F0CED7A7CF00AF30D629D21A6C4749AE7BCEF05252CD4878236
-NOTES=Sua loi DOIFONT/SUAFONT bo sot font SHX tren may nhieu font, ho tro ma %%nnn va che do ep dong bo 100% font, kem sua loi gop/khong gop PDF
+SHA256=C5A3255722585FF45D24A7BE3D0F61977F1CB701416BBD0A887A9F34BD67C8F1
+NOTES=Thiet ke lai toan bo giao dien Ribbon 7 nhom gon dep chuan Autodesk Dark UI, khong con bi cut chu va dong bo 70 Icon BMP
