@@ -1,4 +1,4 @@
-VERSION=26.7.20261127
+VERSION=26.9.20261203
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=883E75395D2D22C245ACE40F40296912601AF432804EF9571393389CCB7F42E5
-NOTES=Them Icon Ribbon cho Ve Cot (VECOT) va Ve San (VESAN) canh Ve Dam (VEDAM), tron bo Do An BTCT + Gop 1000+ PDF
+SHA256=A5789FA36D1A8F0CED7A7CF00AF30D629D21A6C4749AE7BCEF05252CD4878236
+NOTES=Sua loi DOIFONT/SUAFONT bo sot font SHX tren may nhieu font, ho tro ma %%nnn va che do ep dong bo 100% font, kem sua loi gop/khong gop PDF
