@@ -1,0 +1,4 @@
+VERSION=28.0.20261213
+URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
+SHA256=48831F942D0F28DF0A1E67EA3A4E85ED1C94EED85E989E1887D4CFC303A466EF
+NOTES=Nang cap bao mat v28.0: Xoa ma nguon ro, Khoa ban quyen HMAC-SHA256 v2 (34 lenh Pro), Chong gia mao SHA256 va HTTPS chinh chu
