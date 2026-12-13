@@ -1,4 +1,4 @@
-# VTACAD PRO v28.0
+# VTACAD PRO v28.1
 
 Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tông cốt thép (BTCT), bóc tách khối lượng (QS), quản lý font tiếng Việt và in ấn hàng loạt gộp PDF không giới hạn trang dành cho Autodesk AutoCAD.
 
