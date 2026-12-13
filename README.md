@@ -1,4 +1,4 @@
-# VTACAD PRO v28.1
+# VTACAD PRO v29.0
 
 Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tông cốt thép (BTCT), bóc tách khối lượng (QS), quản lý font tiếng Việt và in ấn hàng loạt gộp PDF không giới hạn trang dành cho Autodesk AutoCAD.
 
@@ -6,7 +6,7 @@ Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tô
 
 - **Hệ điều hành**: Windows 10 / 11 (64-bit).
 - **Phiên bản AutoCAD**: AutoCAD 2015 đến AutoCAD 2026.
-- **Tương thích `LISPSYS` và bảo mật**: Bộ nạp `VTACAD_Loader.lsp` tích hợp kiểm tra chống giả mạo file (`SHA256` và kích thước nhị phân), không phát tán mã nguồn chữ rõ `.lsp`, đồng thời tự động khôi phục `LISPSYS = 1` nếu gặp chế độ `LISPSYS = 0`.
+- **Tương thích `LISPSYS` và bảo mật v29.0**: Xác thực bản quyền, chống giả mạo (`SHA256` thật) và chống clone phần cứng (`Machine ID v2`) được thực thi trực tiếp trong lõi nhị phân C# `VTAPdfMerge.exe` (không để lộ khóa bí mật hay mã nguồn `.lsp` chữ rõ). Bộ nạp `VTACAD_Loader.lsp` tự động khôi phục `LISPSYS = 1` nếu gặp chế độ `LISPSYS = 0`.
 - **Tải trực tiếp bộ cài và kho font**:
   + Bộ cài chính (1 file duy nhất): [VTACAD_Setup.fas](https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas)
   + Gói mở rộng 345+ font SHX xây dựng: [VTACAD_Fonts.zip](https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Fonts.zip)
@@ -42,7 +42,7 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 | `CAPNHAT` | Cập nhật | Kiểm tra và tự động cập nhật phiên bản mới từ GitHub |
 | `VTA_DIAG` | Chẩn đoán | In báo cáo kiểm tra chi tiết từng thành phần (FAS, CUIX, BMP, XML) |
 | `VTA_REPAIR` | Sửa lỗi cài đặt | Xóa cache icon `.mnr` cũ, gắn lại đường dẫn và nạp lại thanh Ribbon |
-| `KICHHOAT` (`VTA_LICENSE`) | Kích hoạt bản quyền | Xem Machine ID, kiểm tra thời hạn và kích hoạt Key v2 (HMAC-SHA256) hoặc Key v1 bản cũ |
+| `KICHHOAT` (`VTA_LICENSE`) | Kích hoạt bản quyền | Xem Machine ID v2 (chống clone), Legacy ID v1, kiểm tra toàn vẹn file và kích hoạt Key v2.1 (HMAC-SHA256) hoặc Key v1 bản cũ |
 
 ### Nhóm 2: TRỤC VÀ DIM
 

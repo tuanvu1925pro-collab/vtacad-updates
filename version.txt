@@ -1,4 +1,4 @@
-VERSION=28.1.20261213
+VERSION=29.0.20261213
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=BCF2B1944C6925A7167D6195CC32421BDBDE642F57E266850D68FC50209E81B1
-NOTES=Hotfix v28.1: Sua loi bad function khi goi 34 lenh Pro (IN, VEDAM, VECOT, VESAN, DOIFONT, CAIFONT...)
+SHA256=F55B8B7391C72FB3C250A034B4C83A25C3C3668CFF79CFD0E713A9D7D5CFA336
+NOTES=Bao mat v29.0: Loi C# xac thuc HMAC-SHA256 an XOR, Machine ID v2 chong clone, Session Nonce, an symbol goc, kiem tra SHA256 that
