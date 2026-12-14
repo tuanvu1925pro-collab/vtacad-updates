@@ -1,4 +1,4 @@
-# VTACAD PRO v1.0
+# VTACAD PRO v1.1
 
 Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tông cốt thép (BTCT), bóc tách khối lượng (QS), quản lý font tiếng Việt và in ấn hàng loạt gộp PDF không giới hạn trang dành cho Autodesk AutoCAD.
 
@@ -48,13 +48,13 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 
 | Lệnh tắt | Tên chức năng | Mô tả |
 | :--- | :--- | :--- |
-| `TRUC` (`LT`) | Lưới trục | Vẽ hệ thống lưới trục định vị theo tiêu chuẩn bản vẽ xây dựng |
+| `TRUC` (`VTRUC`) | Lưới trục | Vẽ hệ thống lưới trục định vị theo tiêu chuẩn bản vẽ xây dựng |
 | `CDO` | Cao độ | Chèn ký hiệu cốt cao độ |
-| `MC` | Mặt cắt | Vẽ ký hiệu đường cắt mặt cắt |
+| `VMC` | Mặt cắt | Vẽ ký hiệu đường cắt mặt cắt |
 | `TRICH` | Chi tiết | Vẽ ký hiệu vòng tròn trích chi tiết |
-| `AD` (`DDA`) | Auto-Dim | Tự động ghi kích thước 3 lớp |
+| `VDIM` (`DDA`) | Auto-Dim | Tự động ghi kích thước 3 lớp |
 | `ADMC` | Dim mặt cắt | Tự động ghi kích thước cho mặt cắt |
-| `CD` | Cắt chân Dim | Cắt và gióng thẳng hàng chân đường kích thước |
+| `VCD` | Cắt chân Dim | Cắt và gióng thẳng hàng chân đường kích thước |
 
 ### Nhóm 3: KẾT CẤU BTCT
 
@@ -76,9 +76,9 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 | `BGME` | Excel Giằng | Xuất bảng thống kê giằng móng sang Excel |
 | `TRGM` | Trỏ tia Giằng | Vẽ tia chỉ điểm kiểm tra đối tượng giằng móng đã bóc |
 | `XGM` | Xóa nét Giằng | Xóa nhanh các nét đo và tia giằng móng |
-| `TKB` (`TB`) | Đếm Block | Thống kê số lượng Block trong vùng chọn |
+| `TKB` (`VTKB`) | Đếm Block | Thống kê số lượng Block trong vùng chọn |
 | `TBE` | Excel Block | Xuất bảng thống kê Block sang Excel |
-| `TC` | Xóa tia trỏ | Xóa sạch toàn bộ tia chỉ điểm Block |
+| `VTC` | Xóa tia trỏ | Xóa sạch toàn bộ tia chỉ điểm Block |
 | `TKTEXT` | Đếm Text | Thống kê nội dung và số lượng Text |
 | `TXTE` | Excel Text | Xuất bảng thống kê Text sang Excel |
 | `TRT` | Trỏ tia Text | Vẽ tia chỉ điểm kiểm tra các đối tượng Text đã thống kê |
@@ -97,7 +97,7 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 
 | Lệnh tắt | Tên chức năng | Mô tả |
 | :--- | :--- | :--- |
-| `IN` (`MPLOT`/`TPL`) | In hàng loạt | Hộp thoại in hàng loạt từ Model Space hoặc Layout, chọn rõ 2 chế độ **Gộp file** hoặc **Không gộp file** |
+| `VIN` (`MPLOT`/`TPL`) | In hàng loạt | Hộp thoại in hàng loạt từ Model Space hoặc Layout, chọn rõ 2 chế độ **Gộp file** hoặc **Không gộp file** |
 | `QIN` | In nhanh | Quét chọn hoặc nhấn Enter để in và tự gộp toàn bộ khung bản vẽ thành 1 file PDF |
 | `GOPPDF` | Gộp PDF | Công cụ gộp nhanh hàng trăm đến hơn 1.000 file PDF lẻ trong một thư mục theo thứ tự số tự nhiên |
 | `DMBV` | Danh mục BV | Tự động lập bảng danh mục bản vẽ |
@@ -106,10 +106,10 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 
 | Lệnh tắt | Tên chức năng | Mô tả |
 | :--- | :--- | :--- |
-| `DT` | Diện tích | Đo diện tích liên tục |
-| `TL` | Chiều dài | Tính tổng chiều dài đường cong theo Layer |
-| `DS` | Đánh số | Đánh số thứ tự tăng dần thông minh |
-| `PU` | Dọn rác | Dọn sạch đối tượng rác làm nhẹ bản vẽ |
+| `VDT` | Diện tích | Đo diện tích liên tục |
+| `VTL` | Chiều dài | Tính tổng chiều dài đường cong theo Layer |
+| `VDS` | Đánh số | Đánh số thứ tự tăng dần thông minh |
+| `VPU` | Dọn rác | Dọn sạch đối tượng rác làm nhẹ bản vẽ |
 
 ### Nhóm 8: HƯỚNG DẪN (Nút lớn cuối thanh Ribbon)
 
@@ -119,9 +119,9 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 
 ## 4. Hướng dẫn nhanh 3 tính năng thường dùng
 
-### In hàng loạt và gộp PDF (`IN`, `QIN`, `GOPPDF`)
+### In hàng loạt và gộp PDF (`VIN`, `QIN`, `GOPPDF`)
 
-- Gõ `IN` để mở hộp thoại in.
+- Gõ `VIN` để mở hộp thoại in.
 - Chọn máy in (`DWG To PDF.pc3`), khổ giấy, nét in (CTB), phương thức bắt khung (`Block Khung` hoặc `Polyline`) và thư mục lưu file PDF.
 - Tại mục **5. CHE DO XUAT FILE PDF**, chọn rõ 1 trong 2 chế độ:
   + **Gop file**: Tự động gộp toàn bộ trang in thành 1 file PDF duy nhất bằng bộ gộp offline `VTAPdfMerge.exe` (không giới hạn số lượng bản vẽ). Có tùy chọn phụ giữ thêm bản sao các file trang lẻ nếu cần.
