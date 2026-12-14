@@ -1,4 +1,4 @@
-# VTACAD PRO v30.0
+# VTACAD PRO v31.0
 
 Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tông cốt thép (BTCT), bóc tách khối lượng (QS), quản lý font tiếng Việt và in ấn hàng loạt gộp PDF không giới hạn trang dành cho Autodesk AutoCAD.
 
@@ -63,6 +63,7 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 | `VEDAM` | Vẽ dầm | Triển khai mặt cắt dọc, mặt cắt ngang và bảng thống kê cốt thép dầm (1 đến 5 nhịp, 2 đầu công xôn, thép treo dầm phụ) |
 | `VECOT` | Vẽ cột | Triển khai chi tiết cột nhiều tầng (1 đến 5 tầng, giật cấp tiết diện, thép chờ, đai gia cường) |
 | `VESAN` | Vẽ sàn | Triển khai mặt bằng cốt thép sàn, mặt cắt trích phóng đại 1-1 và bảng thống kê thép |
+| `VEMONG` | Vẽ móng | Triển khai mặt bằng, mặt cắt 1-1 và bảng thống kê thép Móng đơn BTCT hoặc Đài cọc (2, 3, 4, 5, 6 cọc) |
 
 ### Nhóm 4: BÓC TÁCH QS
 

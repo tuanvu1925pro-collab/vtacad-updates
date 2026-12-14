@@ -1,4 +1,4 @@
-VERSION=30.0.20261214
+VERSION=31.0.20261214
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=16A9356DD58B8A5E0968EB0F9B87CE1B510EE33DC105CB9C139B5630FB993496
-NOTES=Sua loi v30.0: Nap moi tab ban ve (PerDocument=True), Het do khi mo CAD, Tu khoi phuc FILEDIA va Undo khi ESC/loi, Nang cap VTA_PRO Hub, Dong bo VTA_DIAG
+SHA256=38FCB205B10E8CC529F22DEDDA80E536C242B860DBB43A326B89746039FC3E7A
+NOTES=Them lenh VEMONG (Ve mong don BTCT va Dai 2/3/4/5/6 coc TCVN) kem icon Ribbon lon, giu nguyen bao mat v30.0 (36 lenh Pro)
