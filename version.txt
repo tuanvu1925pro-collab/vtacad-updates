@@ -1,4 +1,4 @@
-VERSION=29.0.20261213
+VERSION=30.0.20261214
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=F55B8B7391C72FB3C250A034B4C83A25C3C3668CFF79CFD0E713A9D7D5CFA336
-NOTES=Bao mat v29.0: Loi C# xac thuc HMAC-SHA256 an XOR, Machine ID v2 chong clone, Session Nonce, an symbol goc, kiem tra SHA256 that
+SHA256=16A9356DD58B8A5E0968EB0F9B87CE1B510EE33DC105CB9C139B5630FB993496
+NOTES=Sua loi v30.0: Nap moi tab ban ve (PerDocument=True), Het do khi mo CAD, Tu khoi phuc FILEDIA va Undo khi ESC/loi, Nang cap VTA_PRO Hub, Dong bo VTA_DIAG

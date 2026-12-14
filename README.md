@@ -1,4 +1,4 @@
-# VTACAD PRO v29.0
+# VTACAD PRO v30.0
 
 Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tông cốt thép (BTCT), bóc tách khối lượng (QS), quản lý font tiếng Việt và in ấn hàng loạt gộp PDF không giới hạn trang dành cho Autodesk AutoCAD.
 
@@ -6,7 +6,7 @@ Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tô
 
 - **Hệ điều hành**: Windows 10 / 11 (64-bit).
 - **Phiên bản AutoCAD**: AutoCAD 2015 đến AutoCAD 2026.
-- **Tương thích `LISPSYS` và bảo mật v29.0**: Xác thực bản quyền, chống giả mạo (`SHA256` thật) và chống clone phần cứng (`Machine ID v2`) được thực thi trực tiếp trong lõi nhị phân C# `VTAPdfMerge.exe` (không để lộ khóa bí mật hay mã nguồn `.lsp` chữ rõ). Bộ nạp `VTACAD_Loader.lsp` tự động khôi phục `LISPSYS = 1` nếu gặp chế độ `LISPSYS = 0`.
+- **Tương thích `LISPSYS`, đa bản vẽ và bảo mật v30.0**: Bộ nạp `VTACAD_Loader.lsp` chạy với `PerDocument="True"` (nạp đầy đủ vào mọi tab `.dwg`, không còn mất lệnh ở bản vẽ thứ 2), loại bỏ kiểm tra mạng chặn UI khi khởi động, tự khôi phục biến hệ thống (`FILEDIA`, `CMDDIA`, `OSMODE`) và Undo Group khi bấm `ESC`, đồng thời xác thực bản quyền và `SHA256` thật ngay trong lõi nhị phân C# `VTAPdfMerge.exe`.
 - **Tải trực tiếp bộ cài và kho font**:
   + Bộ cài chính (1 file duy nhất): [VTACAD_Setup.fas](https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas)
   + Gói mở rộng 345+ font SHX xây dựng: [VTACAD_Fonts.zip](https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Fonts.zip)
@@ -36,7 +36,7 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 
 | Lệnh tắt | Tên chức năng | Mô tả |
 | :--- | :--- | :--- |
-| `VTA_PRO` | Bảng lệnh Pro | Mở trung tâm điều khiển hợp nhất toàn bộ tính năng nâng cao |
+| `VTA_PRO` | Bảng lệnh Pro | Mở trung tâm điều khiển 2 cột gồm đầy đủ 20 công cụ (`VEDAM`, `VECOT`, `VESAN`, `IN`, `QIN`, `GOPPDF`, `CAIFONT`, `DOIFONT`, `SUAFONT`, `KICHHOAT`, `CAPNHAT`, `HDSD`...) |
 | `VTA` | Menu cũ | Mở bảng điều khiển giao diện cổ điển |
 | `VTA_SETUP` | Cài đặt | Mở hộp thoại quản lý trạng thái cài đặt, kiểm tra dung lượng file và icon |
 | `CAPNHAT` | Cập nhật | Kiểm tra và tự động cập nhật phiên bản mới từ GitHub |
