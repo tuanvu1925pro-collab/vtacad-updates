@@ -1,4 +1,4 @@
-# VTACAD PRO v1.1
+# VTACAD PRO v1.2
 
 Bộ công cụ tự động hóa thiết kế, triển khai kết cấu bê tông cốt thép (BTCT), bóc tách khối lượng (QS), quản lý font tiếng Việt và in ấn hàng loạt gộp PDF không giới hạn trang dành cho Autodesk AutoCAD.
 
@@ -77,7 +77,7 @@ Hệ thống sẽ tự động kiểm tra phiên bản mới từ `version.txt`,
 | `TRGM` | Trỏ tia Giằng | Vẽ tia chỉ điểm kiểm tra đối tượng giằng móng đã bóc |
 | `XGM` | Xóa nét Giằng | Xóa nhanh các nét đo và tia giằng móng |
 | `TKB` (`VTKB`) | Đếm Block | Thống kê số lượng Block trong vùng chọn |
-| `TBE` | Excel Block | Xuất bảng thống kê Block sang Excel |
+| `TBE` / `TXTE` / `BGME` / `XEXCEL` | Xuất bảng Excel (`.xlsx`) | Quét chọn bất kỳ bảng nào trên bản vẽ (`ACAD_TABLE` hoặc bảng vẽ bằng `LINE` và `TEXT`) để xuất thẳng ra file `.xlsx` thật, không lỗi COM |
 | `VTC` | Xóa tia trỏ | Xóa sạch toàn bộ tia chỉ điểm Block |
 | `TKTEXT` | Đếm Text | Thống kê nội dung và số lượng Text |
 | `TXTE` | Excel Text | Xuất bảng thống kê Text sang Excel |

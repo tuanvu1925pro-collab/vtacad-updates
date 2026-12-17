@@ -1,4 +1,4 @@
-VERSION=1.1.20261214
+VERSION=1.2.20261217
 URL=https://raw.githubusercontent.com/tuanvu1925pro-collab/vtacad-updates/main/VTACAD_Setup.fas
-SHA256=6C5014C327F41A523D2B41C729CB60254B0D4E8E61F9D52F904B568FD06B7934
-NOTES=Them lenh VEMONG (Ve mong don BTCT va Dai 2/3/4/5/6 coc TCVN) kem icon Ribbon lon, giu nguyen toan bo lop bao mat v30.0 (36 lenh Pro)
+SHA256=A3B4995382C6BC48429BC228D28A4CB2D107F156EB46A04ED0FB2567C29DABF1
+NOTES=VTACAD PRO v1.2: Xuat Excel .xlsx that tu moi bang CAD (XEXCEL, TBE, TXTE, BGME, VEDAM, VEMONG, QSCOT), khong loi COM
